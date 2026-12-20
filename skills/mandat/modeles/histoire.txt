@@ -1,0 +1,17 @@
+statut: à approuver
+question: la question du cadrage, en une phrase
+réponse: la réponse, la décision, le montant, la date, en deux phrases
+public: qui lira ce deck
+décision: ce que le public doit décider
+
+# <type de page> | Titre complet, phrase avec une conclusion | Titre court
+preuve: P1, P2
+aussi: chiffre, tableau
+
+# <type de page> | Deuxième titre complet | Deuxième titre court
+preuve: P3
+aussi: graphique
+
+# blanche | Titre complet de la dernière page | Titre court
+preuve: P7
+aussi:

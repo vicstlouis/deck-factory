@@ -1,0 +1,3 @@
+id;énoncé;valeur;unité;période;origine;source;emplacement;extrait;calcul;confiance
+P1;Ventes totales du client;12,5;M$;2025;client;Fichier des ventes fourni;Feuille Ventes, cellule F200;;calculs/ventes.mjs ligne 14;vérifié
+P2;Marge brute moyenne du secteur;20;%;2024;public;Nom de la source publique;https://adresse-de-la-page.exemple (consultée le 2026-01-15);"« extrait copié de la page, avec population et base »";;une seule source

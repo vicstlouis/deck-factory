@@ -1,0 +1,221 @@
+titre: Où investir et quoi changer pour regagner le BAIIA de Givrel
+sous: Diagnostic et plan d'action, fin janvier 2027
+client: Distribution Givrel
+accroche: 1,9 M$ par an
+icone: camion
+style: leger
+source: Données Givrel 2025-2026 (cas fictif), notre analyse
+
+# sommaire | Corriger le stock et les petites commandes regagne 1,9 M$ par an, sans acheter 8 camions | 1,9 M$ par an à regagner, sans acheter 8 camions
+= 1,9 M$ par an | de BAIIA à regagner d'ici l'été 2027, en corrigeant le stock de Québec et les petites commandes
+- La flotte explique peu la baisse | Le service n'a reculé qu'à Québec, où les produits manquent | lieu
+- Deux changements coïncident avec la baisse | Le stock de Québec s'est inversé et les petites commandes ont explosé | boite
+- Le plan se teste avant de s'étendre | Trois actions pour 275 k$, avec un test de six semaines dès février | cible
+
+## Diagnostic
+# graphique | Les ventes ont monté de 3 M$, mais les pertes, les crédits et la livraison ont plus qu'effacé le gain de marge | Les coûts ont monté plus vite que la marge
+~ cascade | Pertes, crédits et chauffeurs pèsent le plus | Variation du BAIIA, k$, de 2025 à 2026
+- BAIIA 2025 | 5508
+- Marge brute | 800
+- Pertes | -620
+- Crédits | -600
+- Chauffeurs | -550
+- Entrepôt | -400
+- Entretien | -260
+- Carburant | -240
+- Ventes et adm. | -194
+- *BAIIA 2026 | 3444
+= −2,1 M$ | de BAIIA en un an, de 6,8 % à 4,1 % des revenus
+> Pertes, crédits et chauffeurs pèsent près de sept fois plus que l'entretien et la location
+# tableau | Le BAIIA recule de 2,1 M$ même si les revenus montent de 3 M$ | Le résultat poste par poste
+: Poste (k$) | Exercice 2025 | Exercice 2026 | Variation
+- Revenus | 81 000 | 84 000 | 3 000
+- Coût des marchandises vendues | 61 000 | 63 200 | 2 200
+- *Marge brute | 20 000 | 20 800 | 800
+- *Pertes d'inventaire | 900 | 1 520 | 620
+- Main-d'œuvre d'entrepôt | 4 600 | 5 000 | 400
+- Livraison : chauffeurs | 3 300 | 3 850 | 550
+- Livraison : carburant | 1 150 | 1 390 | 240
+- Livraison : entretien et location d'appoint | 900 | 1 160 | 260
+- Pénalités et crédits clients | 450 | 1 050 | 600
+- Frais de vente | 2 050 | 2 250 | 200
+// Montants en milliers de dollars.
+# chiffre | Le service n'a reculé qu'à Québec, où les produits manquent | Le service recule seulement à Québec
+= 71,2 % | des livraisons de Québec sont complètes et à l'heure, contre 93,1 % en 2025
+repère: 2025
+actuel: 2026
+- Laval | 95,0 | 94,8
+- *Québec | 71,2 | 93,1
+- Sherbrooke | 94,8 | 93,2
+> Les pannes de camion restent stables, de 1,4 % à 1,3 % des livraisons
+# graphique | À Québec, les ruptures de stock passent de 1,8 % à 23,3 % des livraisons | À Québec, une livraison sur quatre manque un produit
+~ colonnes | Complètes et à l'heure | % des livraisons, par entrepôt
+: 2025 | 2026
+unité: %
+- Laval | 94,8 | 95,0
+- Québec | 93,1 | 71,2
+- Sherbrooke | 93,2 | 94,8
+~ colonnes | Touchées par une rupture | % des livraisons, par entrepôt
+: 2025 | 2026
+unité: %
+- Laval | 1,0 | 1,2
+- Québec | 1,8 | 23,3
+- Sherbrooke | 1,4 | 0,7
+> La cause inscrite est le produit manquant, pas le camion
+# graphique | Six camions causent 62 % des pannes, et leur âge n'explique pas la différence | Six camions causent 62 % des pannes
+~ barres | Pannes par camion | Nombre en 2026, numéro du camion
+- *Camion 07 | 13
+- *Camion 12 | 12
+- *Camion 18 | 12
+- *Camion 24 | 12
+- *Camion 29 | 12
+- *Camion 38 | 12
+- 36 autres, moyenne | 1,25
+= 62 % | des pannes viennent de 6 camions sur 42
+# comparer | Acheter 8 camions rapporterait au mieux 0,3 M$ par an, contre un an et quart pour une remise à niveau | Réparer 6 camions se rembourse plus vite qu'en acheter 8
+: Acheter 8 camions | *Remettre 6 camions à niveau
+= 4,9 ans | 1,25 an | pour se rembourser
+- Investissement | 1 600 k$ | 150 k$
+- Gain par an | 329 k$ | 120 k$
+- Gain de service | 0,65 point | 0,46 point
+> Un diagnostic de 20 k$ en février précise la cause des pannes avant toute réparation
+# citation | Les équipes décrivent le même problème, vu de trois endroits | Ce que les équipes nous ont dit
+- « On manque de produits sur nos gros vendeurs, ça arrive plusieurs fois par semaine. » | Entrepôt de Québec
+- « On voit toujours les mêmes camions au garage. » | Livraison
+- « On fait plus d'arrêts par jour, mais le camion revient moins plein. » | Répartition
+
+## Causes
+# avantapres | À Québec, le stock des gros vendeurs a fondu de moitié pendant que celui des articles lents doublait | À Québec, le stock s'est inversé
+- Gros vendeurs | 19 | 9 | jours de stock | Ils manquent 24 jours par an, contre 3 l'an dernier
+- Articles lents | 48 | 103 | jours de stock | Laval et Sherbrooke bougent peu
+- Péremption | 188 | 787 | k$ par an | Quatre fois plus, sur les seuls articles lents
+> Cause probable, de nouveaux paramètres de commande au début de 2026, à confirmer avec vous
+# causes | De nouveaux paramètres de commande ont probablement retourné le stock de Québec | Comment le stock de Québec a pu se retourner
+= Nouveaux paramètres de commande au début de 2026
+- On commande trop peu de gros vendeurs | Ils manquent sur les tablettes | Les livraisons partent incomplètes
+- On commande trop d'articles lents | Ils restent plus de trois mois | Ils périment avant d'être vendus
+> Laval et Sherbrooke n'ont pas ce profil et restent stables
+# graphique | Le stock de Québec s'écarte des deux autres entrepôts sur trois mesures | Trois mesures, un seul entrepôt touché
+~ colonnes | Gros vendeurs | jours de stock
+: 2025 | 2026
+- Laval | 20 | 19
+- Québec | 19 | 9
+- Sherbrooke | 20 | 19
+~ colonnes | Articles lents | jours de stock
+: 2025 | 2026
+- Laval | 47 | 53
+- Québec | 48 | 103
+- Sherbrooke | 48 | 52
+~ colonnes | Péremption | k$, articles lents
+: 2025 | 2026
+- Laval | 292 | 318
+- Québec | 188 | 787
+- Sherbrooke | 130 | 106
+# graphique | Depuis la fin du minimum, plus du tiers des livraisons sont de petites commandes | Les petites commandes dépassent le tiers des livraisons
+~ colonnes | Commandes de moins de 500 $ | % des livraisons du mois
+unité: %
+bulle: avr. 26 | Fin du minimum de commande
+- déc. 24 | 13
+- janv. 25 | 11
+- févr. 25 | 9
+- mars 25 | 9
+- avr. 25 | 11
+- mai 25 | 10
+- juin 25 | 13
+- juill. 25 | 10
+- août 25 | 13
+- sept. 25 | 11
+- oct. 25 | 9
+- nov. 25 | 9
+- déc. 25 | 8
+- janv. 26 | 9
+- févr. 26 | 7
+- mars 26 | 6
+- *avr. 26 | 19
+- *mai 26 | 33
+- *juin 26 | 38
+- *juill. 26 | 40
+- *août 26 | 39
+- *sept. 26 | 38
+- *oct. 26 | 36
+- *nov. 26 | 37
+= −60 $ | par petite livraison, une fois le coût de servir compté
+= 187 $ | par livraison de 500 $ et plus
+# graphique | En 2026, une petite livraison laisse 81 $ de marge brute pour 141 $ de coût de servir | Une petite livraison coûte plus qu'elle ne rapporte
+~ cascade | Du profit brut à la perte | $ par livraison de moins de 500 $, 2026
+- Entrepôt | 39
+- Chauffeurs | 46
+- Carburant | 22
+- Entretien | 18
+- Crédits | 16
+- *Total du coût | 141
+= 81 $ | de marge brute par petite livraison
+# avantapres | Les dépanneurs commandent 42 % plus souvent pour 8 % plus de revenus | Le même client commande plus souvent, pour presque la même somme
+- Part des petites commandes | 6 % | 38 % | des livraisons | De mars à juin 2026
+- Marge par petite livraison | −18 $ | −60 $ | après coût de servir | De 2025 à 2026
+# chiffre | Les crédits accordés aux clients ont plus que doublé en un an | Les crédits ont plus que doublé
+= 1 050 k$ | de crédits et de pénalités en 2026, contre 450 k$ en 2025
+texte: Les crédits suivent les livraisons incomplètes. Corriger le stock de Québec réduit les deux en même temps.
+
+## Plan
+# cartes | Trois actions peuvent ramener environ 1,9 M$ par an pour 275 k$ d'investissement | Trois actions valent 1,9 M$ par an
+- Corriger le stock de Québec | Plus de gros vendeurs, moins d'articles lents. Le gain le plus grand, testé en premier. | 1 170 k$
+- Demander des frais ou un minimum sous 500 $ | Le client garde le choix, commander plus à la fois ou payer la livraison. | 610 k$
+- Remettre six camions à niveau | Seulement les six qui causent la plupart des pannes, après diagnostic. | 120 k$
+> Nous recommandons de plafonner les articles lents partout, pour rester sous 500 k$ engagés
+# graphique | Le stock de Québec domine dans les trois cas, de 1,1 M$ à 2,5 M$ par an | Le gain va de 1,1 à 2,5 M$ selon le cas
+~ empilé | Gain annuel par action | k$, rythme annuel complet
+: Stock de Québec | Frais ou minimum | Camions
+- Prudent | 670 | 360 | 69
+- Central | 1170 | 610 | 120
+- Ambitieux | 1600 | 770 | 172
+= 1,9 M$ | par an au cas central
+= 1,1 M$ | par an au cas prudent
+# matrice | Le stock de Québec vient en premier, l'achat de camions en dernier | Par quoi commencer
+axes: Effort | Gain
+- *Corriger le stock de Québec | 3 | 9,5
+- *Demander des frais ou un minimum | 2,5 | 5,8
+- Remettre six camions à niveau | 4 | 2,5
+- Ajouter un supplément carburant | 2 | 3,2
+- Acheter 8 camions | 9 | 2,8
+# tableau | Trois hypothèses séparent le cas prudent du cas ambitieux | Ce que chaque cas suppose
+: Hypothèse | Prudent | *Central | Ambitieux
+- Péremption évitée | 50 % | 75 % | 100 %
+- Crédits évités | 40 % | 70 % | 90 %
+- Ventes récupérées | 40 % | 70 % | 90 %
+- Frais par livraison | 25 $ | 40 $ | 50 $
+- Livraisons perdues | 20 % | 15 % | 10 %
+- Pannes évitées | 40 % | 70 % | 100 %
+# etapes | Un test de six semaines à Québec dès février vérifie l'effet avant d'étendre | On teste avant d'étendre
+- Janvier | Décider | Le comité choisit. Rien ne change avant le 8 janvier.
+- *Février à mi-mars | Tester | Six semaines à Québec, sur la moitié des articles visés.
+- Avril à juin | Étendre | Si la rupture tombe à 0,5 jour ou moins. Les frais commencent le 1er avril.
+- Dès juillet | Plein régime | Réparation des camions et gain complet à l'été.
+> Au-delà de 1,4 jour de rupture à la mi-mars, on arrête
+# calendrier | Le plan s'étale de janvier à août, avec quatre points de décision | Huit mois, quatre points de décision
+: Janv. | Févr. | Mars | Avr. | Mai | Juin | Juill. | Août
+jalons: 1,9 Comité | 3,4 Fin du test | 5,9 Revue des départs | 6,6 Choix carburant
+- Stock de Québec | *2-3,5 Test de six semaines | 3,5-6 Extension | *7-8 Régime complet
+- Frais ou minimum | 3-3 Annonce | 4-8 En vigueur le 1er avril
+- Camions | 2-2 Diagnostic | 7-8 Réparations
+- Argent immobilisé | 3-8 Suivi mensuel, alerte à 450 k$
+# cartes | Quatre seuils décident de la suite du plan | Quatre seuils à surveiller
+- Réparation | Un camion n'est réparé que si la réparation coûte moins de 25 k$ | 25 k$ | cle
+- Rupture | À la mi-mars, 0,5 jour ou moins, on étend. Au-delà de 1,4, on arrête | 0,5 jour | boite
+- Départs | Fin mai, si plus de 30 % des petites livraisons partent, les frais baissent | 30 % | gens
+- Argent immobilisé | Au-delà de 450 k$, les achats et les réparations attendent | 450 k$ | argent
+# cartes | Six risques sont suivis pendant le test | Six risques suivis pendant le test
+- Clients qui partent | Frais ramenés à 25 $ au-delà de 30 % de départs | gens
+- Fournisseurs | Les palettes complètes forcent à acheter plus qu'on ne vend | usine
+- Données manquantes | Aucune livraison à Sherbrooke du 9 au 15 mars 2026 | ecran
+- Argent immobilisé | Plafond de 500 k$, alerte à 450 k$ | argent
+- Période des Fêtes | Aucun changement entre le 15 novembre et le 8 janvier | temps
+- Réparations | Le diagnostic remplace l'hypothèse de 25 k$ par une soumission | cle
+# decisions | Trois décisions du comité permettent de commencer en février | Trois décisions à prendre
+- Autoriser le test à Québec | 100 k$ | Février | 1,2 M$ par an | Les produits continuent de manquer
+- Annoncer des frais ou un minimum sous 500 $ | 25 k$ | 1er avril | 610 k$ par an | Plus du tiers des livraisons restent à perte
+- Faire le diagnostic des six camions | 20 k$ | Février | 120 k$ par an | On achète sans connaître la cause
+# fin | Commencer par Québec, dès février
+- 8 janvier | fin du gel des changements
+- Fin janvier | Décision du comité
+- Mi-mars | Résultat du test et décision d'étendre
