@@ -1,6 +1,6 @@
 /* Installe /mandat et /deck dans Claude Code : node installer.mjs [--vers "<dossier .claude>"] [--sans-essai]
    Un skill du même nom qui ne vient pas d'ici est mis de côté, jamais effacé.
-   Les ajouts de la personne (ma-voix.md, mes-constats.json, fiches de domaine, logos) sont gardés. */
+   Les ajouts de la personne (ma-voix.md, mes-constats.json, mes-methodes.json, fiches de domaine, logos) sont gardés. */
 import { readFileSync as lire, writeFileSync as ecrire, existsSync as existe, mkdirSync, mkdtempSync, readdirSync, copyFileSync, cpSync, rmSync, lstatSync, statSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";

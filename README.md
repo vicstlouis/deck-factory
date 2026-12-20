@@ -39,7 +39,7 @@ Tu peux aussi le demander en mots simples, par exemple « fais le mandat complet
 
 - Les documents du client et les présentations restent dans ton dossier. Claude lit ce dont il a besoin, comme dans toute conversation avec lui.
 - Les recherches web se font par secteur, jamais avec le nom du client.
-- `constats.json` contient des constats généraux, sans nom ni chiffre. Garde la même règle si tu en ajoutes.
+- `constats.json` et `methodes.json` contiennent des constats et des façons de faire générales, sans nom ni chiffre de client. Garde la même règle si tu en ajoutes.
 - L'exemple, Givrel, est une entreprise inventée.
 
 ## Adapter à toi
@@ -47,7 +47,7 @@ Tu peux aussi le demander en mots simples, par exemple « fais le mandat complet
 Dans `.claude/skills/mandat`, une mise à jour ne touche jamais à ces fichiers.
 
 - `ma-voix.md`, les titres que tu aimes et ceux que tu corriges
-- `mes-constats.json`, tes propres constats généraux
+- `mes-constats.json` et `mes-methodes.json`, tes propres constats et façons de faire
 - les fiches de secteur que tu ajoutes dans `domaines`
 
 Pour mettre à jour, télécharge la nouvelle version et relance l'installateur. Pour désinstaller, supprime les dossiers `mandat` et `deck` de `.claude/skills`.

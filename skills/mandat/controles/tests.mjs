@@ -251,5 +251,11 @@ essai("jetons.mjs : un mandat inconnu est dit proprement", () => { const x = spa
 r = lancer("jetons.mjs", path.join(ESSAI, "bon"));
 essai("jetons.mjs sur les vrais journaux : un tableau, sans planter ni contenu (" + r.lignes + " lignes)", () => r.code === 0 && /Jetons du mandat|Journaux introuvables/.test(r.out) && !/Error:|at file:/.test(r.out) || r.out);
 
+/* ---------------- constats et méthodes ---------------- */
+const JM = JSON.parse(fs.readFileSync(path.join(ici, "..", "methodes.json"), "utf8")).methodes, JC = JSON.parse(fs.readFileSync(path.join(ici, "..", "constats.json"), "utf8")).constats;
+essai("methodes.json : numéros uniques, contenu rempli, besoins connus de constats.json (" + JM.length + " fiches)", () => new Set(JM.map(m => m.id)).size === JM.length && JM.every(m => m.nom && m.contenu.length >= 2 && m.besoins.every(b => JC.some(c => c.besoin === b))));
+essai("methodes.mjs : sans argument, la liste ; un besoin, des titres ; un type, le contenu", () => /^Types : /.test(lancer("methodes.mjs").out) && /GRI\d+ · grille · Choisir un logiciel\n/.test(lancer("methodes.mjs", "logiciel").out) && !/ {3}- /.test(lancer("methodes.mjs", "logiciel").out) && / {3}- /.test(lancer("methodes.mjs", "Logiciel", "grilles").out));
+essai("methodes.mjs : par numéro, seulement ces fiches ; besoin inconnu dit clairement", () => { const x = lancer("methodes.mjs", "gri1,PLA2").out; return x.split("\n").filter(l => /^[A-Z]{3}\d+ · /.test(l)).length === 2 && /Besoin inconnu : patate/.test(lancer("methodes.mjs", "patate").out); });
+
 console.log(`\n${ok} réussis, ${ko} échoués`);
 process.exit(ko ? 1 : 0);

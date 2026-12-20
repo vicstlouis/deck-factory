@@ -8,6 +8,7 @@ Entrée : documents du client, demande de la personne. Sortie : `1-cadrage.md` (
 - Remplir la fiche du problème : question, décision à prendre, qui décide, échéance, mesure du succès, précision voulue, hors sujet.
 - Écrire la réponse du premier jour : situation, complication, résolution. Une phrase chacune, avant toute analyse.
 - Constats généraux : `node "${CLAUDE_SKILL_DIR}/controles/constats.mjs"` liste les besoins et les secteurs, puis `constats.mjs "<besoin,besoin>" "<secteur>"`. En garder 3 à 6 qui collent vraiment, réécrits pour ce client, avec leur piège. Aucun ne colle : l'écrire.
+- Méthodes : `node "${CLAUDE_SKILL_DIR}/controles/methodes.mjs" "<besoin,besoin>"` donne les titres des fiches (démarches, grilles, entrevues, indicateurs, livrables, plans, ordres de pages, sources). Écrire dans « Méthodes utiles » les 4 à 8 numéros qui serviront, avec l'étape. Lire au complet (`methodes.mjs ENT1,ENT6`) seulement les entrevues, pour les questions au client.
 - Lister les données reçues et celles qui manquent.
 
 ## Critères de passage
@@ -16,4 +17,5 @@ Entrée : documents du client, demande de la personne. Sortie : `1-cadrage.md` (
 - [ ] 5 questions au client au plus, chacune liée à une donnée manquante qui change la réponse.
 - [ ] Réponse du premier jour en trois phrases.
 - [ ] Domaine nommé (ou « aucun, fiche à créer »).
+- [ ] « Méthodes utiles » remplie, ou « aucune ne colle » écrit.
 - [ ] Le fichier tient sur une page.
