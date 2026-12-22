@@ -10,6 +10,7 @@ Entrée : documents du client, demande de la personne. Sortie : `1-cadrage.md` (
 - Constats généraux : `node "${CLAUDE_SKILL_DIR}/controles/constats.mjs"` liste les besoins et les secteurs, puis `constats.mjs "<besoin,besoin>" "<secteur>"`. En garder 3 à 6 qui collent vraiment, réécrits pour ce client, avec leur piège. Aucun ne colle : l'écrire.
 - Méthodes : `node "${CLAUDE_SKILL_DIR}/controles/methodes.mjs" "<besoin,besoin>"` donne les titres des fiches (démarches, grilles, entrevues, indicateurs, livrables, plans, ordres de pages, sources). Écrire dans « Méthodes utiles » les 4 à 8 numéros qui serviront, avec l'étape. Lire au complet (`methodes.mjs ENT1,ENT6`) seulement les entrevues, pour les questions au client.
 - Lister les données reçues et celles qui manquent.
+- Noter les livrables promis au client (section « Livrables » du mandat, one-pager, courriel), avec les onglets ou la forme demandés s'ils sont donnés. Noter aussi si un classeur servirait au client ou aux chiffres du deck, même sans être promis : il se bâtit à l'étape 4b.
 
 ## Critères de passage
 - [ ] Une seule question, avec un chiffre ou une date mesurable.
@@ -18,4 +19,5 @@ Entrée : documents du client, demande de la personne. Sortie : `1-cadrage.md` (
 - [ ] Réponse du premier jour en trois phrases.
 - [ ] Domaine nommé (ou « aucun, fiche à créer »).
 - [ ] « Méthodes utiles » remplie, ou « aucune ne colle » écrit.
+- [ ] « Livrables promis » rempli (fichier et forme, ou « présentation seulement »).
 - [ ] Le fichier tient sur une page.

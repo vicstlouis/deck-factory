@@ -9,7 +9,7 @@ Du dossier du client au PowerPoint monté dans la Deck Factory. Tout en françai
 
 ## Dossier du mandat
 
-Le dossier donné par la personne. Sans dossier, en créer un à son nom dans Documents et y copier les documents reçus. Les fichiers de sortie vont à sa racine : `1-cadrage.md`, `2-arbre.md`, `3-analyses.md`, `preuves.csv`, `4-contestation.md`, `histoire.txt`, `contenu.txt`, puis le PowerPoint et la page Deck Factory. Modèles à remplir : `${CLAUDE_SKILL_DIR}/modeles/`.
+Le dossier donné par la personne. Sans dossier, en créer un à son nom dans Documents et y copier les documents reçus. Les fichiers de sortie vont à sa racine : `1-cadrage.md`, `2-arbre.md`, `3-analyses.md`, `preuves.csv`, `4-contestation.md`, le fichier promis et `livrable.md`, `histoire.txt`, `contenu.txt`, puis le PowerPoint et la page Deck Factory. Modèles à remplir : `${CLAUDE_SKILL_DIR}/modeles/`.
 
 ## Parcours
 
@@ -20,12 +20,13 @@ Le dossier donné par la personne. Sans dossier, en créer un à son nom dans Do
 | ARRÊT 1 | Montrer l'arbre, attendre l'accord de la personne | | |
 | 3 Analyser | `${CLAUDE_SKILL_DIR}/etapes/3-analyser.md` | `3-analyses.md`, `preuves.csv` | 60 k |
 | 4 Contester | `${CLAUDE_SKILL_DIR}/etapes/4-contester.md` | `4-contestation.md` | 20 k |
+| 4b Classeur | `${CLAUDE_SKILL_DIR}/etapes/4b-livrer.md` | le classeur Excel (promis au client, ou source des chiffres du deck), `livrable.md` | 60 k |
 | 5 Raconter | `${CLAUDE_SKILL_DIR}/etapes/5-histoire.md`, `${CLAUDE_SKILL_DIR}/voix.md` | `histoire.txt` | 6 k |
 | ARRÊT 2 | Montrer les titres courts, attendre l'accord, puis écrire `statut: approuvé` | | |
 | 6 Écrire | `${CLAUDE_SKILL_DIR}/etapes/6-contenu.md`, `${CLAUDE_SKILL_DIR}/voix.md` | `contenu.txt` | 8 k |
 | 7 Dessiner | `${CLAUDE_SKILL_DIR}/../deck/SKILL.md`, à partir de « Lancer » | PowerPoint, page Deck Factory ouverte dans Chrome | 5 k |
 
-Un mandat finit toujours par l'étape 7. Il n'est pas fini tant que la page Deck Factory n'est pas ouverte dans le Chrome de la personne. Elle peut s'arrêter à l'arrêt 1 si elle voulait seulement une analyse rapide.
+Un mandat finit toujours par l'étape 7. L'étape 4b cherche toujours l'occasion d'un classeur Excel : le fichier promis au client, ou la source des graphiques et tableaux du deck. Un fichier promis manque : le mandat n'est pas fini. Il n'est pas fini tant que la page Deck Factory n'est pas ouverte dans le Chrome de la personne. Elle peut s'arrêter à l'arrêt 1 si elle voulait seulement une analyse rapide.
 
 Plafond atteint : s'arrêter, dire où on en est, demander à la personne.
 
@@ -48,6 +49,6 @@ Au départ, lister les fichiers du dossier du mandat. Reprendre à l'étape qui 
 
 ## Fin
 
-Donner les liens du PowerPoint et de la page. Proposer deux choses, en une ligne chacune : le tableau des jetons (`node "${CLAUDE_SKILL_DIR}/controles/jetons.mjs" "<dossier du mandat>"`), et d'ajouter un ou deux constats généraux à `${CLAUDE_SKILL_DIR}/mes-constats.json` ou une façon de faire à `${CLAUDE_SKILL_DIR}/mes-methodes.json` (même forme que `constats.json` et `methodes.json`, sans nom, sans chiffre, sans détail qui permet de reconnaître le client). Ne l'écrire que sur son accord.
+Donner les liens du PowerPoint et de la page. Proposer deux choses, en une ligne chacune : le tableau des jetons (`node "${CLAUDE_SKILL_DIR}/controles/jetons.mjs" "<dossier du mandat>"`), et d'ajouter un ou deux constats généraux à `${CLAUDE_SKILL_DIR}/mes-constats.json` ou une façon de faire à `${CLAUDE_SKILL_DIR}/mes-methodes.json` (même forme que `constats.json` et `methodes.json`, sans nom, sans chiffre, sans détail qui permet de reconnaître le client). Ne l'écrire que sur son accord. Après l'étape 3, ajouter une preuve avec Edit seulement : `sed -i` ou `>>` sur `preuves.csv` déplace la fin de l'étape 3 dans le tableau des jetons.
 
 Node introuvable : relancer l'installateur du téléchargement. Adapté en partie de hire-your-mck (Brian Lee, licence MIT).

@@ -9,6 +9,7 @@ Autres formulations écartées :
 **Mesure du succès** :
 **Précision voulue** :
 **Hors sujet** :
+**Livrables promis** (fichier et forme demandée, ou « présentation seulement ») :
 **Domaine** :
 
 ## Réponse du premier jour

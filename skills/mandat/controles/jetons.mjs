@@ -18,6 +18,7 @@ const ETAPES = [
   { nom: "2 Arbre MECE", fichiers: ["2-arbre.md"], plafond: 8000 },
   { nom: "3 Analyser", fichiers: ["3-analyses.md", "preuves.csv"], plafond: 60000 },
   { nom: "4 Contester", fichiers: ["4-contestation.md"], plafond: 20000 },
+  { nom: "4b Classeur", fichiers: ["livrable.md"], plafond: 60000 },
   { nom: "5 Histoire", fichiers: ["histoire.txt"], plafond: 6000 },
   { nom: "6 Contenu", fichiers: ["contenu.txt"], plafond: 8000 },
   { nom: "7-9 Deck", fichiers: ["mon-deck.json", "*.pptx"], plafond: 3000 },

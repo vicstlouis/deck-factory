@@ -1,6 +1,6 @@
 # Étape 5 · Histoire
 
-Entrée : `4-contestation.md`, `3-analyses.md` et `preuves.csv` (les trois seuls fichiers lus), plus `../voix.md`. Sortie : `histoire.txt` (modèle `../modeles/histoire.txt`), `statut: à approuver`. Plafond 6 k.
+Entrée : `4-contestation.md`, `3-analyses.md`, `preuves.csv` et `livrable.md` (les quatre seuls fichiers lus), plus `../voix.md`. Un classeur promis au client est présenté dans le deck (à quoi il sert, comment le tenir à jour). Sortie : `histoire.txt` (modèle `../modeles/histoire.txt`), `statut: à approuver`. Plafond 6 k.
 
 ## À faire
 - Réécrire chaque titre dont l'hypothèse a été révisée ou réfutée : il dit ce que les données montrent.
